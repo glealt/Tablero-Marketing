@@ -1,0 +1,5 @@
+{
+  "name": "Segunda Prueba Taller",
+  "description": "An interactive forecasting dashboard for media investment and mix share, featuring ARIMA projections, regression models, and CAGR KPI tracking through 2030.",
+  "requestFramePermissions": []
+}
